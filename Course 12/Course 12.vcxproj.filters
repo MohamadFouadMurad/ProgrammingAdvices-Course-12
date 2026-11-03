@@ -61,6 +61,9 @@
     <Filter Include="Source Files\016-Union">
       <UniqueIdentifier>{a0ef56c0-730d-4170-8008-e2c8653ea170}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\017-Training">
+      <UniqueIdentifier>{cf71bae2-0086-42a4-9dab-c1ace4bf9fa5}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="01-Data Structures\01-What is Data Structure and Why.cpp">
@@ -197,6 +200,9 @@
     </ClCompile>
     <ClCompile Include="015-Map\01-What is Map.cpp">
       <Filter>Source Files\015-Map</Filter>
+    </ClCompile>
+    <ClCompile Include="017-Training\01-Training.cpp">
+      <Filter>Source Files\017-Training</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
